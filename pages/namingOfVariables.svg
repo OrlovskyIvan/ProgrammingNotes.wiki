@@ -1,0 +1,98 @@
+<svg fill="none" viewBox="0 0 800 5000" width="800" height="5000" xmlns="http://www.w3.org/2000/svg">
+	<foreignObject width="100%" height="100%">
+		<div xmlns="http://www.w3.org/1999/xhtml">
+			<link rel="stylesheet" href="../assets/css/main.css" />
+			<div class="container">
+				<div class="block">
+					<div class="notes__container">
+						<h3>Naming of variables</h3>
+						<div class="note">
+							<p class="note__p"><span class="note__bold">Getters and setters</span> are used to <span class="note__bold">control properties</span> of an object.</p>
+							<p class="note__p">You can use getters and setters as wrappers around an ordinary property of an object.</p>
+							<p class="note__p">In this case you can use a property defined like <span class="note__bold">"_property" to store the main data and use "property" to define setter and getter</span>.</p>
+							<p class="note__p">In JavaScript there is a widely known convention that <span class="note__bold">properties starting with an underscore "_" are internal and should not be touched from outside</span> the object.</p>
+							<p class="note__p">Example:</p>
+							<div class="code">
+								<span class="code__p">let user = {</span>
+								  <span class="code__p"><span class="code__space"></span>get name() {</span>
+								    <span class="code__p"><span class="code__space code__space-x2"></span>return this._name;</span>
+								  <span class="code__p"><span class="code__space"></span>},</span>
+								  <span class="code__empty-line"></span>
+								  <span class="code__p"><span class="code__space"></span>set name(value) {</span>
+								    <span class="code__p"><span class="code__space code__space-x2"></span>if (value.length меньше 4) {</span>
+								      <span class="code__p"><span class="code__space code__space-x3"></span>alert("Name is too short, need at least 4 characters");</span>
+								      <span class="code__p"><span class="code__space code__space-x3"></span>return;</span>
+								    <span class="code__p"><span class="code__space code__space-x2"></span>}</span>
+								    <span class="code__p"><span class="code__space code__space-x2"></span>this._name = value;</span>
+								  <span class="code__p"><span class="code__space"></span>}</span>
+								<span class="code__p">};</span>
+								<span class="code__empty-line"></span>
+								<span class="code__p">user.name = "Pete";</span>
+								<span class="code__p">alert(user.name); // Pete</span>
+								<span class="code__empty-line"></span>
+								<span class="code__p">user.name = ""; // Name is too short...</span>
+							</div>
+						</div>
+						<div class="note">
+							<p class="note__p">There are <span class="note__bold">private properties of a class that start with "#"</span>. They are <span class="note__bold">accessible only from inside</span> the class.</p>
+							<p class="note__p">Example:</p>
+							<div class="code">
+								<span class="code__p">class CoffeeMachine {</span>
+								<span class="code__p"><span class="code__space"></span>#waterLimit = 200;</span>
+								<span class="code__empty-line"></span>
+								<span class="code__p"><span class="code__space"></span>#fixWaterAmount(value) {</span>
+								<span class="code__p"><span class="code__space code__space-x2"></span>if (value меньше 0) return 0;</span>
+								<span class="code__p"><span class="code__space code__space-x2"></span>if (value больше this.#waterLimit) return this.#waterLimit;</span>
+								<span class="code__p"><span class="code__space"></span>}</span>
+								<span class="code__empty-line"></span>
+								<span class="code__p"><span class="code__space"></span>setWaterAmount(value) {</span>
+								<span class="code__p"><span class="code__space code__space-x2"></span>this.#waterLimit = this.#fixWaterAmount(value);</span>
+								<span class="code__p"><span class="code__space"></span>}</span>
+								<span class="code__empty-line"></span>
+								<span class="code__p">}</span>
+								<span class="code__empty-line"></span>
+								<span class="code__p">let coffeeMachine = new CoffeeMachine();</span>
+								<span class="code__empty-line"></span>
+								<span class="code__p">// can't access privates from outside of the class</span>
+								<span class="code__p">coffeeMachine.#fixWaterAmount(123); // Error</span>
+								<span class="code__p">coffeeMachine.#waterLimit = 1000; // Error</span>
+							</div>
+						</div>
+						<div class="note">
+							<p class="note__p">A <span class="note__bold">class</span> start with a <span class="note__bold">capital</span> letter.</p>
+						</div>
+						<div class="note">
+							<p class="note__p">It is common practice that <span class="note__bold">event handlers of a HTML elements</span> start with <span class="note__bold">on*</span> and consist <span class="note__bold">only lower letters</span>. But they can be named in various ways: Onclick, ONCLICK/</p>
+							<p class="note__p">Example:</p>
+							<div class="code">
+								<span class="code__p">onclick="alert('Клик!')"</span>
+							</div>
+							<p class="note__p">Event handlers of a DOM element start <span class="note__bold">only with on*</span> and consist <span class="note__bold">only lower letters</span>.</p>
+							<p class="note__p">Example:</p>
+							<div class="code">
+								<span class="code__p">elem.onclick = function() { // перезапишет существующий обработчик</span>
+								<span class="code__p"><span class="code__space"></span>alert('Клик!'); // выведется только это</span>
+							  	<span class="code__p">};</span>
+							</div>
+							<p class="note__p">In the addEventListener events are named as they are called in JavaScript.</p>
+							<p class="note__p">Example:</p>
+							<div class="code">
+								<span class="code__p">elem.addEventListener( "click" , () => alert('Клик!')</span>
+							</div>
+							<p class="note__p">In the <span class="note__bold">React</span> naming of events on components is wrote like <span class="note__bold">onClick</span>.</p>
+							<p class="note__p">Example:</p>
+							<div class="code">
+								<span class="code__p">onClick={handleClick}</span>
+							</div>
+							<p class="note__p"><span class="note__bold">Event handlers</span> are named like <span class="note__bold">handle*</span>.</p>
+							<p class="note__p">Example:</p>
+							<div class="code">
+								<span class="code__p">onClick={handleClick}</span>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</foreignObject>
+</svg>

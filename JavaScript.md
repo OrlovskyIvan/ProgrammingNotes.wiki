@@ -1,0 +1,1 @@
+<img src="./pages/javascript.svg" width="900" height="auto" alt="Notes about programming">

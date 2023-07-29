@@ -1,0 +1,18 @@
+<svg fill="none" viewBox="0 0 800 5000" width="800" height="5000" xmlns="http://www.w3.org/2000/svg">
+	<foreignObject width="100%" height="100%">
+		<div xmlns="http://www.w3.org/1999/xhtml">
+			<link rel="stylesheet" href="../assets/css/main.css" />			
+			<div class="container">
+				<div class="notes__container">
+						<h3>JavaScript</h3>
+						<div class="note">
+							<p class="note__p">Methods <span class="note__bold">getElementsBy* return live collections</span>. That means if you select elements and add a new element in code it will also be added in the collection.</p>
+						</div>
+						<div class="note">
+							<p class="note__p"><span class="note__bold">User attributes</span> of html elements should be prefixed with <span class="note__bold">"data-*"</span>. Then they will be accessible through the property <span class="note__bold">dataset</span>.</p>
+						</div>
+					</div>
+			</div>
+		</div>
+	</foreignObject>
+</svg>

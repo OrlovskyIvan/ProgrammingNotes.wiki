@@ -1,0 +1,26 @@
+<svg fill="none" viewBox="0 0 800 5000" width="800" height="5000" xmlns="http://www.w3.org/2000/svg">
+	<foreignObject width="100%" height="100%">
+		<div xmlns="http://www.w3.org/1999/xhtml">
+			<link rel="stylesheet" href="../assets/css/main.css" />
+			<div class="container">
+				<div class="block">
+					<div class="notes__container">
+						<h3>Objects</h3>
+						<div class="note">
+							<p class="note__p">Objects are equal to each other only if it is the same object.</p>
+						</div>
+						<div class="note">
+							<p class="note__p">There is no native method to deep clone an object.</p>
+							<p class="note__p">structuredClone(value) isn't supported in nodejs webworkers.</p>
+						</div>
+						<div class="note">
+							<p class="note__p">You shouldn't use cycle <span class="note__bold">for in</span> for arrays because it is optimised for <span class="note__bold">objects</span>.</p>
+							<p class="note__p">You can use cycle <span class="note__bold">for of</span> for iterable objects when you don't need the number of an item.</p>
+							<p class="note__p">Iterable objects include instances of built-ins such as Array, String, TypedArray, Map, Set, NodeList (and other DOM collections), as well as the arguments object, generators produced by generator functions, and user-defined iterables</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</foreignObject>
+</svg>
