@@ -159,15 +159,15 @@
 				<h2>Table of contents</h2>
 				<div>
 					<ul>
-						<li><a href="https://github.com/OrlovskyIvan/ProgrammingNotes/wiki/Objects">1. Objects</a></li>
-						<li><a href="https://github.com/OrlovskyIvan/ProgrammingNotes/wiki/Naming-of-variables">2. Naming of variables</a></li>
-						<li><a href="https://github.com/OrlovskyIvan/ProgrammingNotes/wiki/JavaScript">3. JavaScript</a></li>
-						<li><a href="https://github.com/OrlovskyIvan/ProgrammingNotes/wiki/React">4. React</a></li>
-						<li><a href="https://github.com/OrlovskyIvan/ProgrammingNotes/wiki/React-Router-6.4">5. React Router 6.4</a></li>
-						<li><a href="https://github.com/OrlovskyIvan/ProgrammingNotes/wiki/Performance">6. Performance</a></li>
-						<li><a href="https://github.com/OrlovskyIvan/ProgrammingNotes/wiki/Compatibility">7. Compatibility</a></li>
-						<li><a href="https://github.com/OrlovskyIvan/ProgrammingNotes/wiki/To-read">8. To read</a></li>
-						<li><a href="https://github.com/OrlovskyIvan/ProgrammingNotes/wiki/To-do">9. To do</a></li>
+						<li>1. Objects</li>
+						<li>2. Naming of variables</li>
+						<li>3. JavaScript</li>
+						<li>4. React</li>
+						<li>5. React Router 6.4</li>
+						<li>6. Performance</li>
+						<li>7. Compatibility</li>
+						<li>8. To read</li>
+						<li>9. To do</li>
 					</ul>
 				</div>
 			</div>
