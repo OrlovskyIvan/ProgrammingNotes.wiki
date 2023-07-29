@@ -2,7 +2,7 @@
 [2. Naming of variables](https://github.com/OrlovskyIvan/ProgrammingNotes/wiki/Naming-of-variables)
 [3. JavaScript](https://github.com/OrlovskyIvan/ProgrammingNotes/wiki/JavaScript)
 [4. React](https://github.com/OrlovskyIvan/ProgrammingNotes/wiki/React)
-[5. React Router 6.4](https://github.com/OrlovskyIvan/ProgrammingNotes/wiki/React-Router-6.4)
+[5. React Router 6.4](https://github.com/OrlovskyIvan/ProgrammingNotes/wiki/React-Router-6.4.)
 [6. Performance](https://github.com/OrlovskyIvan/ProgrammingNotes/wiki/Performance)
 [7. Compatibility](https://github.com/OrlovskyIvan/ProgrammingNotes/wiki/Compatibility)
 [8. To read](https://github.com/OrlovskyIvan/ProgrammingNotes/wiki/To-read)
